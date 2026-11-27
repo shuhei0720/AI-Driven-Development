@@ -7,3 +7,5 @@
 | Codex | [Codex版](AI-Driven-Development-CAF-ALZ-Codex.md) |
 | Claude Code | [Claude Code版](AI-Driven-Development-CAF-ALZ-Claude-Code.md) |
 | GitHub Copilot | [GitHub Copilot版](AI-Driven-Development-CAF-ALZ-GitHub-Copilot.md) |
+
+別の題材：[Invoice SaaSの元サンプル版](AI-Driven-Development-book-samples.md)。
